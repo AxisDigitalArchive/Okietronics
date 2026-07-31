@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What am I actually selling? — Okietronics Workshop</title>
+<meta name="description" content="Working out the pitch: four candidate positions for a legacy electronics practice, and why the documentation angle is the differentiator.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+<script>
+  (function () {
+    var s = null; try { s = localStorage.getItem('okie-theme'); } catch (e) {}
+    document.documentElement.setAttribute('data-theme',
+      s || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="banner">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <b>You're in the workshop.</b> This page is a draft on purpose. Nothing here is a promise.
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="Okietronics home">
+      <svg class="mark" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+        <rect x="6.5" y="4.5" width="11" height="15" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M10.2 4.5a1.8 1.8 0 0 0 3.6 0" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <g stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+          <path d="M6.5 8.5h-3M6.5 12h-3M6.5 15.5h-3"/>
+          <path d="M17.5 8.5h3M17.5 12h3M17.5 15.5h3"/>
+        </g>
+      </svg>
+      <span class="brand-text"><strong>Okietronics</strong> <span>&mdash; Oklahoma</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../../">Home</a>
+      <a href="../../services/">Services</a>
+      <a href="../../about/">About</a>
+      <a href="../" aria-current="page">Workshop</a>
+      <a href="../../log/">Log</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle light / dark">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+        <path class="icon-sun" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+              d="M12 4.5v-2M12 21.5v-2M4.5 12h-2M21.5 12h-2M6.7 6.7 5.3 5.3M18.7 18.7l-1.4-1.4M6.7 17.3l-1.4 1.4M18.7 5.3l-1.4 1.4"/>
+        <circle class="icon-sun" cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path class="icon-moon" fill="currentColor" d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.5 8.5 0 1 0 10.2 10.2Z"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap wrap-narrow">
+      <p class="eyebrow"><a href="../" style="color:inherit;text-decoration:none">Workshop</a> / Positioning</p>
+      <h1>What am I actually selling?</h1>
+      <div class="meta-row">
+        <span class="status thinking">thinking</span>
+        <time datetime="2026-07-30">Last worked on 2026-07-30</time>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap wrap-narrow">
+      <div class="prose">
+
+        <p class="lede">
+          The skills are twenty-five years of PCB design and embedded firmware. That's an
+          input, not a pitch. Nobody buys "PCB design"&mdash;they buy the resolution of a
+          specific problem they already know they have.
+        </p>
+
+        <h2>Four candidate positions</h2>
+
+        <div class="callout dropped">
+          <span class="callout-label">Dropped</span>
+          <h4>"Contract electrical and embedded engineering"</h4>
+          <p>
+            The obvious one, and the reason it's obvious is that everyone uses it. It puts me
+            in a bucket with every design firm and every offshore shop, competing on price
+            and availability&mdash;the two axes where a one-person practice loses. It also
+            invites open-ended staff augmentation, which is a job with worse benefits.
+          </p>
+        </div>
+
+        <div class="callout dropped">
+          <span class="callout-label">Dropped</span>
+          <h4>"New product development for hardware startups"</h4>
+          <p>
+            The fun one, and a genuinely bad fit. Startups want co-founder-grade availability,
+            their scope mutates monthly, and their ability to pay is a function of their
+            runway. It's also the most crowded corner of the market. Setting aside&mdash;the
+            fact that I <em>enjoy</em> greenfield work isn't a reason to build a business
+            around it.
+          </p>
+        </div>
+
+        <div class="callout dropped">
+          <span class="callout-label">Dropped</span>
+          <h4>"Obsolescence and end-of-life redesign"</h4>
+          <p>
+            Nearly right, and it stays on the <a href="../service-ideas/">service list</a>. But
+            as the <em>headline</em> it's too narrow: it describes a triggering event rather
+            than a capability, so it only catches the buyer during the specific quarter their
+            LTB notice lands. It also frames the work as damage control, which caps what it's
+            worth.
+          </p>
+        </div>
+
+        <div class="callout decided">
+          <span class="callout-label">Decided, for now</span>
+          <h4>"Legacy hardware, made better&mdash;not just kept alive"</h4>
+          <p>
+            Broad enough to cover obsolescence, performance, and feature work; narrow enough
+            to be a real specialty. Crucially it's framed as improvement rather than
+            maintenance, which changes both the conversation and the price. It also happens
+            to be true, which the other three weren't quite.
+          </p>
+        </div>
+
+        <h2>Why this one holds up</h2>
+
+        <p>Three tests, and it passes all three where the alternatives didn't.</p>
+
+        <h3>1. It's a real gap, not an imagined one</h3>
+        <p>
+          Design firms avoid legacy work for a structural reason: it estimates badly. You
+          can't scope what you haven't opened, so a firm either declines it or pads the quote
+          until the client declines instead. That leaves manufacturers with shelves of
+          products that still sell and have no engineer assigned. The gap isn't a
+          marketing story&mdash;it follows from how firms have to price.
+        </p>
+
+        <h3>2. It matches what I'm actually best at</h3>
+        <p>
+          Twenty-five years of getting handed other people's designs. The
+          <a href="../../about/">about page</a> breaks down why that's a distinct skill from
+          greenfield design. Positioning that matches genuine aptitude is defensible;
+          positioning aimed at the market you wish you were in isn't.
+        </p>
+
+        <h3>3. Nobody else leads with documentation</h3>
+        <p>
+          This is the part I keep coming back to. Every consultant will do the redesign.
+          Almost none will hand back a verified schematic, a sourced BOM, and a theory of
+          operation as a <em>named deliverable</em>&mdash;because doing so reduces the client's
+          dependence on them.
+        </p>
+        <p>
+          Leading with it inverts that. "You will not need me next time" is a strange thing
+          to advertise and, I suspect, a very strong one. It's the credible signal that I'm
+          not building a dependency, and it's exactly what someone burned by the last
+          departed engineer is listening for.
+        </p>
+
+        <div class="callout q">
+          <span class="callout-label">Open question</span>
+          <p>
+            Is the documentation angle a <em>headline</em> or a <em>proof point</em>? Leading
+            with it is differentiated but risks sounding like I'm selling paperwork. Burying
+            it wastes the only thing here that competitors won't copy. Current guess: headline
+            on the <a href="../../services/">services page</a>, proof point on the home page.
+          </p>
+        </div>
+
+        <h2>The one-liner</h2>
+
+        <p>Current wording, in descending order of confidence:</p>
+
+        <div class="table-scroll">
+          <table>
+            <tr><th>Use</th><th>Wording</th></tr>
+            <tr><td>Site headline</td><td>Legacy hardware, made better. Not just kept alive.</td></tr>
+            <tr><td>Said out loud</td><td>"I take electronics that companies still depend on and make them faster, add what they're missing, and document them properly."</td></tr>
+            <tr><td>One sentence, cold</td><td>"Twenty-five years of board and firmware design, aimed at the products your team inherited and nobody has time for."</td></tr>
+            <tr><td>The short version</td><td>"I work on old hardware."</td></tr>
+          </table>
+        </div>
+
+        <p class="small">
+          The last one is flippant and it's also the one that starts the most conversations.
+          Worth keeping.
+        </p>
+
+        <div class="callout q">
+          <span class="callout-label">Open question</span>
+          <p>
+            Does "legacy" carry a stink? To some buyers it reads as <em>obsolete, low-status,
+            not worth investing in</em>&mdash;which is precisely the belief that stops them
+            from funding the work. "Installed base," "fielded products," and "mature products"
+            all dodge it, and all sound like a consultant talking. Undecided.
+          </p>
+        </div>
+
+        <h2>What would change my mind</h2>
+        <ul>
+          <li>If conversations reveal that buyers only ever act on a triggering event (an LTB
+              notice, a failure), the narrow obsolescence framing is actually correct and this
+              page is wrong.</li>
+          <li>If the documentation angle draws blank looks rather than recognition, it's a
+              proof point at best and possibly a distraction.</li>
+          <li>If the people who respond are overwhelmingly individuals rather than businesses,
+              the whole pitch needs rewriting in plainer language.
+              &rarr; <a href="../who-is-this-for/">who is this for</a></li>
+        </ul>
+
+      </div>
+
+      <div class="pagenav">
+        <a href="../">&larr; Workshop index</a>
+        <a href="../who-is-this-for/">Who has this problem? &rarr;</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>&copy; <span class="year">2026</span> Okietronics &middot; A practice run, in the open
+       &middot; <a href="https://github.com/AxisDigitalArchive/Okietronics">source</a></p>
+    <p class="footer-tag">Legacy hardware, made better.</p>
+  </div>
+</footer>
+
+<script src="../../theme.js"></script>
+</body>
+</html>

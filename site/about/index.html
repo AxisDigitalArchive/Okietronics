@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Okietronics</title>
+<meta name="description" content="Twenty-five years of PCB design and embedded firmware across two manufacturers' product design departments, and why legacy modernization is the part I'm best at.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css">
+<script>
+  (function () {
+    var s = null; try { s = localStorage.getItem('okie-theme'); } catch (e) {}
+    document.documentElement.setAttribute('data-theme',
+      s || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="banner">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <b>This is a practice run.</b> Okietronics is a real engineer working out a real business
+    idea in the open. Not taking clients yet &mdash; <a href="../workshop/">see the workshop</a>.
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../" aria-label="Okietronics home">
+      <svg class="mark" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+        <rect x="6.5" y="4.5" width="11" height="15" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M10.2 4.5a1.8 1.8 0 0 0 3.6 0" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <g stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+          <path d="M6.5 8.5h-3M6.5 12h-3M6.5 15.5h-3"/>
+          <path d="M17.5 8.5h3M17.5 12h3M17.5 15.5h3"/>
+        </g>
+      </svg>
+      <span class="brand-text"><strong>Okietronics</strong> <span>&mdash; Oklahoma</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../">Home</a>
+      <a href="../services/">Services</a>
+      <a href="./" aria-current="page">About</a>
+      <a href="../workshop/">Workshop</a>
+      <a href="../log/">Log</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle light / dark">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+        <path class="icon-sun" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+              d="M12 4.5v-2M12 21.5v-2M4.5 12h-2M21.5 12h-2M6.7 6.7 5.3 5.3M18.7 18.7l-1.4-1.4M6.7 17.3l-1.4 1.4M18.7 5.3l-1.4 1.4"/>
+        <circle class="icon-sun" cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path class="icon-moon" fill="currentColor" d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.5 8.5 0 1 0 10.2 10.2Z"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">About</p>
+      <h1>Twenty-five years, mostly inside other people's designs</h1>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap wrap-narrow">
+      <div class="prose">
+
+        <p class="lede">
+          I'm <strong>[Your Name]</strong>. I've been doing PCB design and embedded firmware
+          for almost twenty-five years, all of it in the product design departments of
+          manufacturing companies&mdash;two of them&mdash;where I built new products and kept
+          existing ones alive and improving.
+        </p>
+
+        <p>
+          That second half is the part worth explaining, because it's the part most engineers
+          quietly try to avoid.
+        </p>
+
+        <h2>The thing I turn out to be good at</h2>
+
+        <p>
+          New product development is the work everyone wants. Blank sheet, current parts,
+          no constraints you didn't choose. It's genuinely fun and I like doing it.
+        </p>
+
+        <p>
+          But over twenty-five years I kept getting handed the other thing: a product already
+          in the field, designed by someone who left, with files that don't quite match the
+          hardware, and a request that it now be faster, or do something new, or survive
+          another decade. And somewhere in there I noticed I'm better at that than I am at
+          the blank sheet.
+        </p>
+
+        <p>It's a different skill, and it decomposes into a few things:</p>
+
+        <ul>
+          <li><strong>Reading someone else's intent from artifacts.</strong> A schematic, a
+              board, and undocumented firmware are evidence. Figuring out what the original
+              designer was solving for&mdash;including the constraints that no longer
+              apply&mdash;is most of the job, and it's a research skill more than a design one.</li>
+          <li><strong>Knowing what not to touch.</strong> The instinct to rewrite everything
+              is the most expensive instinct in legacy work. Most of the value comes from
+              changing the twenty percent that matters and leaving the rest alone.</li>
+          <li><strong>Tolerating ambiguity long enough to measure.</strong> Legacy systems
+              punish assumptions. The engineer who instruments before theorizing wins.</li>
+          <li><strong>Writing it down.</strong> Genuinely the rarest of these. Most engineers
+              regard documentation as the tax at the end. I've come to think it's the
+              deliverable&mdash;the thing that determines whether the next person can work on
+              the system or has to start over.</li>
+        </ul>
+
+        <h2>Why this, as a business</h2>
+
+        <p>
+          Because it's underserved in a specific and durable way. Design firms want greenfield
+          programs with clean requirements&mdash;legacy work estimates badly, so they either
+          decline it or price in enough padding that the client declines instead. Meanwhile
+          every manufacturer has a shelf of products that still sell, still need attention,
+          and have no engineer assigned.
+        </p>
+
+        <p>
+          An individual with a piece of irreplaceable equipment has it even worse. Nobody at
+          all is selling to them.
+        </p>
+
+        <blockquote>
+          The work I'm best at is the work most people don't want. That's an unusually good
+          starting position for a one-person practice.
+        </blockquote>
+
+        <h2>What I can actually do</h2>
+
+        <p>
+          <!-- TODO: replace this list with your real toolchain and parts. Clients probe it,
+               and an honest short list beats an aspirational long one. -->
+          <em class="small">Placeholder&mdash;fill in with what you genuinely work in.</em>
+        </p>
+
+        <div class="table-scroll">
+          <table>
+            <tr><th>Design</th><td>[EDA tools you use] &middot; multilayer PCB layout &middot; mixed-signal &middot; power &middot; DFM</td></tr>
+            <tr><th>Embedded</th><td>[MCU families] &middot; C / C++ &middot; [RTOS, or bare metal] &middot; bootloaders &middot; low power</td></tr>
+            <tr><th>Interfaces</th><td>I&sup2;C &middot; SPI &middot; UART &middot; [CAN / Modbus / RS-485] &middot; Ethernet &middot; [wireless]</td></tr>
+            <tr><th>Bench</th><td>[scope] &middot; [logic analyzer] &middot; supplies and loads &middot; rework &middot; [anything else you own]</td></tr>
+            <tr><th>Domains</th><td>[the industries your products served]</td></tr>
+          </table>
+        </div>
+
+        <h2>The honest limitations</h2>
+
+        <p>
+          I'm one person. I can't staff a program that needs four engineers, I have no
+          redundancy if I'm sick, and my lab is whatever is on my bench. I'd rather tell you
+          a job is bigger than me at the start than discover it together in month three.
+        </p>
+
+        <p>
+          And right now this is a practice run&mdash;a real skill set and a real intent,
+          working out whether there's a real business here. The
+          <a href="../workshop/">workshop</a> is where that gets figured out, in public.
+        </p>
+
+      </div>
+
+      <div class="pagenav">
+        <a href="../services/">&larr; What I take on</a>
+        <a href="../workshop/">The workshop &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>&copy; <span class="year">2026</span> Okietronics &middot; A practice run, in the open
+       &middot; <a href="https://github.com/AxisDigitalArchive/Okietronics">source</a></p>
+    <p class="footer-tag">Legacy hardware, made better.</p>
+  </div>
+</footer>
+
+<script src="../theme.js"></script>
+</body>
+</html>

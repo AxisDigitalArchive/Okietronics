@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What should this cost? — Okietronics Workshop</title>
+<meta name="description" content="Rate arithmetic for a one-person legacy electronics practice, why legacy work resists fixed pricing, and pricing documentation as a product.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+<script>
+  (function () {
+    var s = null; try { s = localStorage.getItem('okie-theme'); } catch (e) {}
+    document.documentElement.setAttribute('data-theme',
+      s || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="banner">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <b>You're in the workshop.</b> These numbers are working estimates, not a rate card.
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="Okietronics home">
+      <svg class="mark" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+        <rect x="6.5" y="4.5" width="11" height="15" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M10.2 4.5a1.8 1.8 0 0 0 3.6 0" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <g stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+          <path d="M6.5 8.5h-3M6.5 12h-3M6.5 15.5h-3"/>
+          <path d="M17.5 8.5h3M17.5 12h3M17.5 15.5h3"/>
+        </g>
+      </svg>
+      <span class="brand-text"><strong>Okietronics</strong> <span>&mdash; Oklahoma</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../../">Home</a>
+      <a href="../../services/">Services</a>
+      <a href="../../about/">About</a>
+      <a href="../" aria-current="page">Workshop</a>
+      <a href="../../log/">Log</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle light / dark">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+        <path class="icon-sun" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+              d="M12 4.5v-2M12 21.5v-2M4.5 12h-2M21.5 12h-2M6.7 6.7 5.3 5.3M18.7 18.7l-1.4-1.4M6.7 17.3l-1.4 1.4M18.7 5.3l-1.4 1.4"/>
+        <circle class="icon-sun" cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path class="icon-moon" fill="currentColor" d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.5 8.5 0 1 0 10.2 10.2Z"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap wrap-narrow">
+      <p class="eyebrow"><a href="../" style="color:inherit;text-decoration:none">Workshop</a> / Pricing</p>
+      <h1>What should this cost?</h1>
+      <div class="meta-row">
+        <span class="status">raw</span>
+        <time datetime="2026-07-30">Last worked on 2026-07-30</time>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap wrap-narrow">
+      <div class="prose">
+
+        <div class="callout q">
+          <span class="callout-label">Caveat</span>
+          <p>
+            Every number on this page is a ballpark from general market knowledge, not
+            researched comparables. The way these become real is asking a friendly
+            design-firm contact what they pay contract engineers. Until then, treat this as
+            arithmetic practice.
+          </p>
+        </div>
+
+        <h2>The gap nobody warns you about</h2>
+
+        <p>
+          Employees think in salary. The instinct is to divide your salary by 2,080 and call
+          that your rate, and it's wrong by a factor of two. What's missing:
+        </p>
+
+        <ul>
+          <li><strong>Non-billable time.</strong> Selling, quoting, invoicing, bookkeeping,
+              and learning. A well-run solo practice bills maybe 60&ndash;70% of working hours.
+              Early on it's worse.</li>
+          <li><strong>Both halves of self-employment tax.</strong> Roughly 15.3% of net,
+              before income tax.</li>
+          <li><strong>No benefits.</strong> No employer health contribution, no match, no paid
+              time off, no disability. Every hour not worked is unpaid.</li>
+          <li><strong>Business costs.</strong> Software, test equipment, insurance,
+              accounting.</li>
+        </ul>
+
+        <p>
+          Rule of thumb: <strong>a consulting rate needs to be roughly 2&ndash;2.5&times; the
+          equivalent hourly salary rate</strong> to produce the same standard of living.
+        </p>
+
+        <h2>Working backwards</h2>
+
+        <pre><code>Target net income          $X
+÷ 0.70                     (SE tax, income tax, business costs)
+= gross revenue needed
+
+Billable hours   = weekly hours × 48 weeks × 0.65 utilization
+Required rate    = gross needed ÷ billable hours</code></pre>
+
+        <p>Two scenarios:</p>
+
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th></th><th>Alongside a job</th><th>Full time</th></tr></thead>
+            <tbody>
+              <tr><td>Hours/week</td><td class="num">10</td><td class="num">35</td></tr>
+              <tr><td>× 48 weeks</td><td class="num">480</td><td class="num">1,680</td></tr>
+              <tr><td>× 0.65 utilization</td><td class="num">312</td><td class="num">1,092</td></tr>
+              <tr><td>at $150/hr</td><td class="num">$46,800</td><td class="num">$163,800</td></tr>
+              <tr><td>net, after ~30%</td><td class="num">~$32,800</td><td class="num">~$114,700</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="small">
+          The full-time column is before health insurance, and it assumes a pipeline with no
+          gaps &mdash; roughly one delivered engagement every month, every month. That's the
+          number to stare at before quitting anything.
+        </p>
+
+        <h2>Where twenty-five years lands on the scale</h2>
+
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Tier</th><th>Rate</th><th>Who</th></tr></thead>
+            <tbody>
+              <tr><td>Newly independent</td><td class="num">$75&ndash;110</td><td>Competing on price</td></tr>
+              <tr><td>Solid mid-senior</td><td class="num">$110&ndash;165</td><td>Most independents</td></tr>
+              <tr><td><strong>Senior specialist</strong></td><td class="num"><strong>$165&ndash;225</strong></td><td>Deep experience in a specific hard problem</td></tr>
+              <tr><td>Urgent remediation</td><td class="num">$200&ndash;300</td><td>Line down, launch blocked</td></tr>
+              <tr><td><em>Design firm, for reference</em></td><td class="num"><em>$180&ndash;275</em></td><td><em>What a firm bills for the same work</em></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout decided">
+          <span class="callout-label">Decided, for now</span>
+          <p>
+            Twenty-five years and a genuine specialty is the <strong>senior specialist</strong>
+            row, not the middle one. The instinct to start low "until I've proven myself" is
+            the most expensive instinct available: the rate you open with becomes the anchor
+            for every renewal, and a low rate is read as a signal about the work. Starting at
+            $165 and being occasionally too expensive beats starting at $110 and never finding
+            out.
+          </p>
+        </div>
+
+        <h2>Why legacy work resists fixed pricing</h2>
+
+        <p>
+          Fixed price is better for everyone when the scope is genuinely known. Legacy work is
+          defined by the scope <em>not</em> being known&mdash;that's what makes it legacy. The
+          unknowns aren't at the edges, they're in the middle: you don't find out the firmware
+          has no build environment, or that three board revisions shipped under one part
+          number, until you're inside.
+        </p>
+
+        <div class="callout decided">
+          <span class="callout-label">Decided</span>
+          <p>
+            <strong>Paid assessment, then fixed price.</strong> A short fixed-fee engagement
+            that produces a written scope, a schedule, and a quote. It solves both failure
+            modes at once: I stop giving away days of scoping to people who never buy, and I
+            stop quoting things I don't understand. The client gets a real number and can walk
+            away with the assessment if they want.
+          </p>
+        </div>
+
+        <p>And when a fixed price is quoted, the discipline is:</p>
+        <ul>
+          <li>Estimate honestly, then multiply. &times;1.5 for familiar work, &times;2 for a
+              new context. If it's genuinely novel, don't fixed-price it at all.</li>
+          <li>Write the <em>exclusions</em> carefully. They matter more than the inclusions.</li>
+          <li>Change orders in writing, every time. "While you're in there, could you
+              also&hellip;" is the most expensive sentence in consulting.</li>
+        </ul>
+
+        <h2>Pricing the documentation</h2>
+
+        <p>
+          This is the interesting problem, and the one I don't have an answer to.
+        </p>
+
+        <p>
+          Documentation is the differentiator&mdash;see <a href="../positioning/">positioning</a>.
+          But it's also the line item every client wants to cut, because it doesn't make the
+          product work. Bundling it hides the value. Charging separately makes it optional,
+          and optional means declined.
+        </p>
+
+        <div class="callout q">
+          <span class="callout-label">Open question</span>
+          <p>
+            Three options and I don't know which is right:
+          </p>
+          <ol>
+            <li><strong>Bundled, non-optional.</strong> "Documentation is part of every
+                engagement" &mdash; strong signal, but the cost is invisible so it reads as
+                free, and free things are valued accordingly.</li>
+            <li><strong>Its own product.</strong> "Design recovery" sold standalone, as the
+                thing you buy <em>before</em> deciding what to do. Makes the value explicit
+                and is a great low-commitment first engagement.</li>
+            <li><strong>Both.</strong> Standalone as an entry offer, bundled everywhere else.
+                Probably right, probably harder to explain.</li>
+          </ol>
+        </div>
+
+        <p>
+          Leaning toward 3, because design recovery works so well as a first engagement:
+          small, bounded, quotable without deep discovery, and it ends with the client holding
+          a document set that makes the next engagement obvious.
+        </p>
+
+        <h2>Package sketches</h2>
+
+        <p class="small">At a $165 blended rate. Rough, and the top of each range is a guess.</p>
+
+        <div class="table-scroll">
+          <table>
+            <thead><tr><th>Package</th><th>Sketch</th></tr></thead>
+            <tbody>
+              <tr><td>Design review</td><td class="num">$2,000&ndash;4,000</td></tr>
+              <tr><td>Assessment / discovery</td><td class="num">$1,800&ndash;7,000</td></tr>
+              <tr><td>BOM obsolescence audit</td><td class="num">$3,000&ndash;6,000</td></tr>
+              <tr><td>Design recovery, single board</td><td class="num">$6,000&ndash;20,000</td></tr>
+              <tr><td>Feature retrofit</td><td class="num">$10,000&ndash;35,000</td></tr>
+              <tr><td>Obsolescence redesign</td><td class="num">$15,000&ndash;45,000</td></tr>
+              <tr><td>Support retainer, capped hours</td><td class="num">$2,500&ndash;7,000/mo</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Terms that aren't negotiable</h2>
+        <ul>
+          <li><strong>Deposit up front</strong>, 30&ndash;50%. A client who won't pay a deposit
+              is telling you something.</li>
+          <li><strong>Progress billing</strong> on anything over a month. Never carry more than
+              three weeks of unbilled work.</li>
+          <li><strong>Net 15 or 30</strong>, not Net 60.</li>
+          <li><strong>Deliverables on final payment.</strong> Design files and source transfer
+              when the invoice clears, stated up front so it's never a surprise.</li>
+          <li><strong>Expenses at cost</strong>, pre-approved above a threshold.</li>
+        </ul>
+
+        <div class="callout q">
+          <span class="callout-label">Open question</span>
+          <p>
+            Do these terms survive contact with an individual client, or does that whole
+            segment need a different structure &mdash; payment up front, no invoicing, fixed
+            scope only? Probably the latter, which is another argument for the productized
+            version in <a href="../who-is-this-for/">who is this for</a>.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="pagenav">
+        <a href="../who-is-this-for/">&larr; Who has this problem?</a>
+        <a href="../service-ideas/">The service list &rarr;</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>&copy; <span class="year">2026</span> Okietronics &middot; A practice run, in the open
+       &middot; <a href="https://github.com/AxisDigitalArchive/Okietronics">source</a></p>
+    <p class="footer-tag">Legacy hardware, made better.</p>
+  </div>
+</footer>
+
+<script src="../../theme.js"></script>
+</body>
+</html>
